@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+DotNet-monitoring/src/bin/
+DotNet-monitoring/src/obj/
+DotNet-monitoring/tests/bin/
+DotNet-monitoring/tests/obj/
+DotNet-monitoring/tests/TestResults/
+DotNet-monitoring/tests/node_modules/
+DotNet-monitoring/tests/package*.json
+
+# Local secrets / overrides
+*.env
+appsettings.Development.json
+.vs/
+.vscode/
+
+# Trivy / scan reports
+trivy*.txt
+dependency-check-report.xml
